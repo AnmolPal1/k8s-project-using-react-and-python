@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: production
+
+
+  #  name space in k8 is logical partioning used to oranized, isolate and manage resources with in the same k8 cluster.
+  # in other word name space as a virtual cluster inside a physical cluster

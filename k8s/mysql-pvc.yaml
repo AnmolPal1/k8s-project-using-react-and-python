@@ -1,0 +1,11 @@
+apiVersion:
+kind: PersistentVolumeClaim
+metadata:
+  name: mysql-pvc 
+  namespace: production
+spec:
+  accessMode:
+    - ReadWriteOnce
+  resoureces:
+    requests:
+      storage: 1Gi
